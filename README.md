@@ -32,3 +32,6 @@ Project Links
 Backend Repository: [Salameh-Project (FastAPI)](https://github.com/mohammadKhalaf003/Salameh-Project.git)
 
 Live API Server: 'https://salameh-apk-production-b807.up.railway.app'
+
+To download the APK : https://drive.google.com/file/d/1hMw4i6zZgLs0j_uXr33P1ialbyOhueJe/view?usp=sharing
+
