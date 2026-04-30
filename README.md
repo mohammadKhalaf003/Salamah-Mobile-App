@@ -1,16 +1,34 @@
-# frontend
+SALAMEH - Emergency Medical Response App (Frontend) 
+The mobile interface for the SALAMEH ecosystem, built with Flutter to provide a seamless and fast experience for both citizens and paramedics during life-threatening situations.
 
-A new Flutter project.
+Note: This project was developed as a graduation project at Al-Zaytoonah University of Jordan by a collaborative team.  
 
-## Getting Started
+Team Contribution
+Mohammad Ibrahim: Lead Backend & API Developer (Full-Stack Integration between Flutter & FastAPI).  
 
-This project is a starting point for a Flutter application.
+Shahd Alfawaz: Backend & Database Engineer.  
 
-A few resources to get you started if this is your first Flutter project:
+Sara Zuraiqi: Frontend Developer.  
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Abdallah Al-Ledawwe: Frontend Developer.  
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Tech Stack
+Framework: Flutter & Dart for cross-platform mobile development.
+
+State Management: Provider/AuthProvider for secure session handling.
+
+API Integration: Custom ApiService layer for real-time communication with the production server.
+
+Key Features
+Face ID Integration: Allows users to register their medical profiles with facial data for emergency identification.  
+
+Paramedic Dashboard: A dedicated interface for medical professionals to scan patients, add diagnoses, and send instant reports.  
+
+Family Management: Users can add and manage children’s medical records linked to their accounts.  
+
+Emergency OTP: Secure account verification and registration protocols.  
+
+Project Links
+Backend Repository: [Salameh-Project (FastAPI)](https://github.com/mohammadKhalaf003/Salameh-Project.git)
+
+Live API Server: 'https://salameh-apk-production-b807.up.railway.app'
